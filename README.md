@@ -1,28 +1,24 @@
-# 💫 About Me:
-I'm an AI engineer with three years of experience taking applied AI from research to production. I own the full lifecycle, including data preparation, fine-tuning, evaluation, orchestration, and deployment, and I ship systems that hold up to real reliability, latency, and cost targets, not just demos.
+## Hi, I'm Vikram Dev
 
-My expertise spans both sides of the stack. On the model side: fine-tuning, eval harnesses, distillation, and alignment. On the systems side: multi-tenant infrastructure, semantic retrieval at scale, observability, and deterministic orchestration. I work in agentic frameworks, advanced context engineering, RAG architectures, and multi-agent workflows, and I write production-quality Python with the discipline that comes from shipping rather than prototyping.
+AI engineer. I build open-source tools that make AI agents and LLM systems more reliable in production: memory that survives across channels, MCP servers that agents use correctly, evals you can actually trust, and voice typing that runs on the subscription you already pay for.
 
-I focus on the parts of applied AI most prototypes skip: tenant isolation, retrieval quality, conflict resolution, auditability, and regulated PII handling under GDPR. I treat reliability, latency, and cost as first-class concerns, and I have the judgment to keep generative LLMs off the hot path when deterministic code does the job better. I'm comfortable acting as a technical advisor across teams, turning ambiguous problems into shipped systems.
+I've spent the last few years taking applied AI from research to production: fine-tuning, eval harnesses, RAG, agentic and multi-agent workflows, and the unglamorous parts most prototypes skip (tenant isolation, retrieval quality, auditability, cost and latency).
 
-I want to build products real users adopt and operators trust: the durable infrastructure and clean abstractions that let teams move fast without breaking what matters.
+### What I'm building
 
-## 🌐 Socials:
+| Project | What it does |
+|---|---|
+| [**Saysy**](https://github.com/vtensor/saysy) | Voice typing for Mac, Windows and Linux. Works with your Claude Code or Codex subscription; no subscription, free open-source offline models. |
+| [**memnex**](https://github.com/vtensor/memnex) | Cross-channel permanent memory for AI agents. A customer moves from a call to WhatsApp to web chat, and every agent already knows the story. Plugs in over MCP. |
+| [**mcpolish**](https://github.com/vtensor/mcpolish) | A static linter for MCP servers. Catches vague, colliding or misleading tool descriptions before agents pick the wrong tool. 23 rules, sub-second scans. |
+| [**evalsig**](https://github.com/vtensor/evalsig) | Tells you whether your LLM eval gains are real or just noise. Paired tests, clustered errors, power analysis, as a release gate in CI. |
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vikram-dev/)
-[![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://easyml.medium.com)
-[![Quora](https://img.shields.io/badge/Quora-%23B92B27.svg?logo=Quora&logoColor=white)](https://www.quora.com/profile/Vikram-Dev-25)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vikramdev.iitd@gmail.com)
+### How I work
 
+- Ship real products, not demos.
+- Keep LLMs off the hot path when plain code does the job better.
+- Measure before claiming: every project ships with its test and verification report.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Gunicorn](https://img.shields.io/badge/gunicorn-%298729.svg?style=for-the-badge&logo=gunicorn&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Neo4J](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=vtensor&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400)
-![](https://streak-stats.demolab.com?user=vtensor&theme=tokyonight&hide_border=true)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=vtensor&layout=compact&theme=tokyonight&hide_border=true)
+### Find me
 
----
-![](https://komarev.com/ghpvc/?username=vtensor&label=Profile%20Views&color=0e75b6&style=flat)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[LinkedIn](https://www.linkedin.com/in/vikram-dev/) · [Medium](https://easyml.medium.com) · [Email](mailto:vikramdev.iitd@gmail.com)
